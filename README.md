@@ -55,9 +55,9 @@ Currently Data Governance / Data Steward at Esure Group in London.
 
 Personal projects using synthetic data:
 
-- **Azure Databricks Insurance Lakehouse:** Bronze, Silver and Gold Delta Lake layers with data quality checks and governance controls
-- **Streaming CDC to Delta Lake Pipeline:** Kafka and Spark Structured Streaming pipeline with change data capture into Delta Lake
-- **PySpark Data Quality Framework:** Reusable checks for completeness, validity, uniqueness, freshness and reconciliation
+- **[Azure Databricks Insurance Lakehouse](https://github.com/ambatibhargav/azure-databricks-insurance-lakehouse):** Bronze, Silver and Gold Delta Lake layers with data quality checks and governance controls
+- **[Streaming CDC to Delta Lake Pipeline](https://github.com/ambatibhargav/streaming-cdc-delta-pipeline):** Kafka and Spark Structured Streaming pipeline with change data capture into Delta Lake
+- **[PySpark Data Quality Framework](https://github.com/ambatibhargav/PySpark-Data-Quality-Framework):** Reusable checks for completeness, validity, uniqueness, freshness and reconciliation
 
 ## Education
 

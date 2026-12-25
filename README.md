@@ -1,24 +1,77 @@
-# Hi, I am Bhargav Ambati
+![Senior Data Engineer banner](banner-design-1-executive-navy.png)
 
-I am a Senior Data Engineer based in London. I have 6+ years of experience building data pipelines and data platforms, mainly with Azure Databricks, PySpark, Delta Lake and Azure Data Factory.
+# Bhargav Ambati
 
-At Esure Group, I work in data governance. I built data quality checks in Databricks for billing, payments, customer and app data, covering 500GB+ a day across 50+ production tables and 150+ Critical Data Elements. The checks and alerts helped cut the time to spot data problems from 48 hours to under 2 hours.
+**Senior Data Engineer | 6+ years | Azure Databricks, PySpark, Delta Lake and Azure Data Factory**
 
-Before this, I built Azure pipelines processing 2TB+ a day from 15+ source systems and streaming pipelines handling 50M+ events a day. I also set up Azure DevOps CI/CD for Databricks and ADF, which cut release time from 3 days to 4 hours.
+I build data platforms and pipelines that teams can trust. My recent work is in insurance data quality and governance, with earlier work in large-scale batch and streaming data engineering.
 
-Tools I use most:
-- Azure Databricks, PySpark, Delta Lake, Azure Data Factory and ADLS
-- Python, SQL and T-SQL
-- Azure Synapse, Snowflake, Airflow and dbt
-- Azure DevOps, GitHub Actions and CI/CD
-- Power BI, data quality checks, data governance, GDPR and RBAC
+Currently Data Governance / Data Steward at Esure Group in London.
 
-Certifications:
-- Microsoft Azure Data Engineer Associate (DP-203)
-- Microsoft Power BI Data Analyst Associate (PL-300)
+## What I do
 
-I am currently building portfolio projects around an Azure Databricks insurance lakehouse, streaming CDC into Delta Lake, and a reusable PySpark data quality framework. I will add the repositories here once they are ready to share.
+- Build ETL and ELT pipelines with Azure Databricks, PySpark, Delta Lake and Azure Data Factory
+- Design medallion and lakehouse data models for analytics and reporting
+- Add data quality checks, lineage, controls and governance for regulated data
+- Build streaming and CDC pipelines with Kafka and Spark Structured Streaming
+- Automate delivery with CI/CD, testing and infrastructure as code
 
-Portfolio: http://ambatibhargav.github.io/Portfolio/
-Contact: bhargav.data05@gmail.com
-LinkedIn: https://www.linkedin.com/in/bhargav006/
+## Key achievements
+
+- Data quality coverage across **500GB+ daily**, **50+ production tables** and **150+ Critical Data Elements**
+- **99.7%+** regulated data integrity
+- Manual data quality review reduced by **60%**
+- Detection time reduced from **48 hours to under 2 hours**
+- Pipelines processing **2TB+ daily** across **15+ source systems**
+- Streaming pipelines handling **50M+ events per day** with sub-minute latency
+- Pipeline latency reduced by **55%** and release time reduced from **3 days to 4 hours**
+
+## Technical skills
+
+**Data platforms and pipelines:** Azure Databricks, PySpark, Apache Spark, Delta Lake, Azure Data Factory (ADF), Azure Data Lake Storage Gen2 (ADLS Gen2), Azure Synapse Analytics, Snowflake, ETL, ELT, data pipelines, medallion architecture, lakehouse architecture
+
+**Languages and SQL:** Python, SQL, T-SQL, Scala, Bash, advanced SQL, CTEs, window functions, query optimisation
+
+**Orchestration, streaming and transformation:** Apache Airflow, dbt, Apache Kafka, Spark Structured Streaming, Change Data Capture (CDC), Apache Flink, Apache NiFi
+
+**Modelling and warehousing:** Dimensional modelling, Kimball modelling, Slowly Changing Dimensions (SCD Type 2), data warehousing, star schema, data marts
+
+**Cloud platforms:** Microsoft Azure, AWS, Google Cloud Platform (GCP), Amazon S3, AWS Glue, Amazon EMR, AWS Lambda, Amazon Redshift, Google BigQuery, Google Dataflow, Google Pub/Sub
+
+**Databases and lakehouse formats:** PostgreSQL, MySQL, MongoDB, Cassandra, DynamoDB, Apache Iceberg, Apache Hudi, Snowpipe, Snowflake Streams, Snowflake Tasks, Delta Lake Time Travel
+
+**Data quality, governance and security:** Data quality, data governance, Unity Catalog, Great Expectations, data lineage, data dictionaries, Critical Data Elements (CDEs), GDPR, role-based access control (RBAC), row-level security (RLS)
+
+**DevOps, testing and delivery:** CI/CD, Azure DevOps, GitHub Actions, GitLab CI/CD, Jenkins, Docker, Kubernetes, Terraform, Infrastructure as Code (IaC), Git, PyTest, unit testing, data testing
+
+**BI, APIs and engineering:** Microsoft Power BI, Tableau, REST APIs, FastAPI, Flask
+
+## Certifications
+
+- Microsoft Certified: Azure Data Engineer Associate (DP-203)
+- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+
+## Portfolio projects
+
+Personal projects using synthetic data:
+
+- **Azure Databricks Insurance Lakehouse:** Bronze, Silver and Gold Delta Lake layers with data quality checks and governance controls
+- **Streaming CDC to Delta Lake Pipeline:** Kafka and Spark Structured Streaming pipeline with change data capture into Delta Lake
+- **PySpark Data Quality Framework:** Reusable checks for completeness, validity, uniqueness, freshness and reconciliation
+
+## Education
+
+- Master's in Data Science, Coventry University
+- Bachelor's in Electronics and Communications Engineering, Jawaharlal Nehru Technological University
+
+## Publications
+
+- Exploring Tools for Vulnerability Management, IEEE 2nd ASAINCON, 2022
+- Exploratory Data Analysis, Prediction of COVID-19 Pandemic, IRJET Journal, 2021
+- Artificial Intelligence for Cyber Security, IRJET Journal, 2021
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/bhargav006/
+- Email: bhargav.data05@gmail.com
+- Location: London, United Kingdom
